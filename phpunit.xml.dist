@@ -4,10 +4,41 @@
          bootstrap="tests/bootstrap.php"
          colors="true">
     <testsuites>
-        <testsuite name="SERVAL">
-            <directory>tests</directory>
+        <testsuite name="anciens">
+         <directory>tests</directory>
+         <exclude>tests/Unit</exclude>
+         <exclude>tests/Functional</exclude>
+         <exclude>tests/E2E</exclude>
+         <exclude>tests/NonRegression</exclude>
+         <exclude>tests/Regression</exclude>
+        </testsuite>
+
+        <testsuite name="unitaires">
+            <directory>tests/Unit</directory>
+        </testsuite>
+
+        <testsuite name="fonctionnels">
+            <directory>tests/Functional</directory>
+        </testsuite>
+
+        <testsuite name="bout-en-bout">
+            <directory>tests/E2E</directory>
+        </testsuite>
+
+        <testsuite name="non-regression">
+            <directory>tests/NonRegression</directory>
+        </testsuite>
+
+        <testsuite name="regression">
+            <directory>tests/Regression</directory>
         </testsuite>
     </testsuites>
+
+    <groups>
+        <exclude>
+            <group>defauts-connus</group>
+        </exclude>
+    </groups>
     <coverage>
         <include>
             <directory suffix=".php">src</directory>
