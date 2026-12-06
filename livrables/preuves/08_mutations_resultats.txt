@@ -1,0 +1,137 @@
+Suite initiale : OK
+
+=== M1 - Coefficient CM ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+.............................................F................F.. 65 / 74 ( 87%)
+........F                                                         74 / 74 (100%)
+
+Time: 00:00.107, Memory: 6.00 MB
+
+There were 3 failures:
+
+1) Serval\Tests\Unit\ServiceCalculatorCaracterisationTest::testCalcul with data set "Coefficient CM" (array('CM'), 15)
+Failed asserting that 10.0 matches expected 15.0.
+
+/tmp/tmprm0fo7wm/serval/tests/Unit/ServiceCalculatorCaracterisationTest.php:29
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+2) Serval\Tests\Unit\ServiceCalculatorCaracterisationTest::testCalcul with data set "Casse et espaces" (array(' cm '), 15)
+Failed asserting that 10.0 matches expected 15.0.
+
+/tmp/tmprm0fo7wm/serval/tests/Unit/ServiceCalculatorCaracterisationTest.php:29
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+3) Serval\Tests\Unit\ServiceCalculatorCaracterisationTest::testTotalDeDeuxLignes
+Failed asserting that 30.0 is identical to 35.0.
+
+/tmp/tmprm0fo7wm/serval/tests/Unit/ServiceCalculatorCaracterisationTest.php:88
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+FAILURES!
+Tests: 74, Assertions: 74, Failures: 3.
+
+Mutation detectee
+
+=== M2 - Coefficient TP ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+...............................................F................. 65 / 74 ( 87%)
+.........                                                         74 / 74 (100%)
+
+Time: 00:00.127, Memory: 6.00 MB
+
+There was 1 failure:
+
+1) Serval\Tests\Unit\ServiceCalculatorCaracterisationTest::testCalcul with data set "Coefficient TP" (array('TP'), 6.7)
+Failed asserting that 10.0 matches expected 6.7.
+
+/tmp/tmprm0fo7wm/serval/tests/Unit/ServiceCalculatorCaracterisationTest.php:29
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+FAILURES!
+Tests: 74, Assertions: 74, Failures: 1.
+
+Mutation detectee
+
+=== M3 - Conversion pourcentage ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+.....................................................F........... 65 / 74 ( 87%)
+.........                                                         74 / 74 (100%)
+
+Time: 00:00.060, Memory: 6.00 MB
+
+There was 1 failure:
+
+1) Serval\Tests\Unit\ServiceCalculatorCaracterisationTest::testCalcul with data set "Part en pourcentage" (array(50), 5)
+Failed asserting that 500.0 matches expected 5.0.
+
+/tmp/tmprm0fo7wm/serval/tests/Unit/ServiceCalculatorCaracterisationTest.php:29
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+FAILURES!
+Tests: 74, Assertions: 74, Failures: 1.
+
+Mutation detectee
+
+=== M4 - Ancien coefficient TP ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+...................F..F.......................................... 65 / 74 ( 87%)
+.........                                                         74 / 74 (100%)
+
+Time: 00:00.057, Memory: 6.00 MB
+
+There were 2 failures:
+
+1) Serval\Tests\Unit\LegacyServiceCalculatorCaracterisationTest::testCalcul with data set "Coefficient TP" (array('TP'), 20)
+Failed asserting that 30.0 matches expected 20.0.
+
+/tmp/tmprm0fo7wm/serval/tests/Unit/LegacyServiceCalculatorCaracterisationTest.php:29
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+2) Serval\Tests\Unit\LegacyServiceCalculatorCaracterisationTest::testCalcul with data set "Alias LAB" (array('LAB'), 20)
+Failed asserting that 30.0 matches expected 20.0.
+
+/tmp/tmprm0fo7wm/serval/tests/Unit/LegacyServiceCalculatorCaracterisationTest.php:29
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+FAILURES!
+Tests: 74, Assertions: 74, Failures: 2.
+
+Mutation detectee
+
+=== M5 - Validation des annees ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+.............FFF................................................. 65 / 74 ( 87%)
+.........                                                         74 / 74 (100%)
+
+Time: 00:00.044, Memory: 6.00 MB
+
+There were 3 failures:
+
+1) Serval\Tests\Unit\AcademicYearCaracterisationTest::testAnneeInvalide with data set "Annees non consecutives" ('2024-2026')
+Failed asserting that exception of type "InvalidArgumentException" is thrown.
+
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+2) Serval\Tests\Unit\AcademicYearCaracterisationTest::testAnneeInvalide with data set "Annees inversees" ('2025-2024')
+Failed asserting that exception of type "InvalidArgumentException" is thrown.
+
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+3) Serval\Tests\Unit\AcademicYearCaracterisationTest::testAnneeInvalide with data set "Limite du siecle" ('69-70')
+Failed asserting that exception of type "InvalidArgumentException" is thrown.
+
+phpvfscomposer:///tmp/tmprm0fo7wm/serval/vendor/phpunit/phpunit/phpunit:106
+
+FAILURES!
+Tests: 74, Assertions: 74, Failures: 3.
+
+Mutation detectee
+
+Suite apres restauration : 0
+
+Score de mutation : 5/5

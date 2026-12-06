@@ -1,0 +1,126 @@
+Suite initiale : OK
+
+=== M1 - Coefficient CM ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+..W....SF........                                                 17 / 17 (100%)
+
+Time: 00:00.053, Memory: 6.00 MB
+
+There was 1 warning:
+
+1) Serval\Tests\AcademicYearTest::testAnneeCourante
+assertRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertMatchesRegularExpression() instead.
+
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+--
+
+There was 1 failure:
+
+1) Serval\Tests\ServiceCalculatorTest::testCoefficients with data set "CM" ('CM', 10.0, 15.0)
+Failed asserting that 10.0 matches expected 15.0.
+
+/tmp/tmprc15_j2b/serval/tests/ServiceCalculatorTest.php:22
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+FAILURES!
+Tests: 17, Assertions: 20, Failures: 1, Warnings: 1, Skipped: 1.
+
+Mutation detectee
+
+=== M2 - Coefficient TP ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+..W....S..F.F....                                                 17 / 17 (100%)
+
+Time: 00:00.038, Memory: 6.00 MB
+
+There was 1 warning:
+
+1) Serval\Tests\AcademicYearTest::testAnneeCourante
+assertRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertMatchesRegularExpression() instead.
+
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+--
+
+There were 2 failures:
+
+1) Serval\Tests\ServiceCalculatorTest::testCoefficients with data set "TP" ('TP', 10.0, 6.7)
+Failed asserting that 10.0 matches expected 6.7.
+
+/tmp/tmprc15_j2b/serval/tests/ServiceCalculatorTest.php:22
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+2) Serval\Tests\ServiceCalculatorTest::testDixHeuresDeTpFontSixVirguleSept
+Failed asserting that 10.0 matches expected 6.7.
+
+/tmp/tmprc15_j2b/serval/tests/ServiceCalculatorTest.php:38
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+FAILURES!
+Tests: 17, Assertions: 20, Failures: 2, Warnings: 1, Skipped: 1.
+
+Mutation detectee
+
+=== M3 - Conversion pourcentage ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+..W....S.........                                                 17 / 17 (100%)
+
+Time: 00:00.030, Memory: 6.00 MB
+
+There was 1 warning:
+
+1) Serval\Tests\AcademicYearTest::testAnneeCourante
+assertRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertMatchesRegularExpression() instead.
+
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+WARNINGS!
+Tests: 17, Assertions: 20, Warnings: 1, Skipped: 1.
+
+Mutation survivante
+
+=== M4 - Ancien coefficient TP ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+..W....S.........                                                 17 / 17 (100%)
+
+Time: 00:00.028, Memory: 6.00 MB
+
+There was 1 warning:
+
+1) Serval\Tests\AcademicYearTest::testAnneeCourante
+assertRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertMatchesRegularExpression() instead.
+
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+WARNINGS!
+Tests: 17, Assertions: 20, Warnings: 1, Skipped: 1.
+
+Mutation survivante
+
+=== M5 - Validation des annees ===
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+..W....S.........                                                 17 / 17 (100%)
+
+Time: 00:00.029, Memory: 6.00 MB
+
+There was 1 warning:
+
+1) Serval\Tests\AcademicYearTest::testAnneeCourante
+assertRegExp() is deprecated and will be removed in PHPUnit 10. Refactor your code to use assertMatchesRegularExpression() instead.
+
+phpvfscomposer:///tmp/tmprc15_j2b/serval/vendor/phpunit/phpunit/phpunit:106
+
+WARNINGS!
+Tests: 17, Assertions: 20, Warnings: 1, Skipped: 1.
+
+Mutation survivante
+
+Suite apres restauration : 0
+
+Score de mutation : 2/5
